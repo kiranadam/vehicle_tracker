@@ -1,0 +1,9 @@
+numpy>=1.24
+opencv-python>=4.8
+scipy>=1.9
+torch>=2.0; extra == 'fastreid'  # If using FastReID ensure PyTorch installed
+torchvision>=0.15
+ultralytics>=8.0  # optional (for YOLO PyTorch)
+onnxruntime>=1.15  # optional (for ONNX)
+git+https://github.com/JDAI-CV/fast-reid.git@main  # optional, FastReID
+matplotlib>=3.0  # for headless display fallback
